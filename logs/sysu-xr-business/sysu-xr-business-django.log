@@ -517,3 +517,27 @@ INFO [2026-04-23 20:34:53] C:\Users\24850\Desktop\游戏业务主机管理\sysu-xr-busin
 INFO [2026-04-23 20:34:53] C:\Users\24850\Desktop\游戏业务主机管理\sysu-xr-business\.venv\Lib\site-packages\django\core\servers\basehttp.py 161 log_message 29692 20488 
  	 "GET /host-detail?bk_host_id=1489 HTTP/1.1" 200 7511 
 
+INFO [2026-04-23 22:37:00] C:\Users\24850\Desktop\游戏业务主机管理\sysu-xr-business\.venv\Lib\site-packages\django\utils\autoreload.py 637 run_with_reloader 35040 28964 
+ 	 Watching for file changes with StatReloader 
+
+INFO [2026-04-23 22:48:28] C:\Users\24850\Desktop\游戏业务主机管理\sysu-xr-business\.venv\Lib\site-packages\django\utils\autoreload.py 637 run_with_reloader 34600 19056 
+ 	 Watching for file changes with StatReloader 
+
+INFO [2026-04-23 22:55:10] C:\Users\24850\Desktop\游戏业务主机管理\sysu-xr-business\.venv\Lib\site-packages\django\utils\autoreload.py 637 run_with_reloader 25384 16420 
+ 	 Watching for file changes with StatReloader 
+
+INFO [2026-04-23 22:56:09] C:\Users\24850\Desktop\游戏业务主机管理\sysu-xr-business\.venv\Lib\site-packages\django\core\servers\basehttp.py 161 log_message 25384 35884 
+ 	 "GET / HTTP/1.1" 200 7586 
+
+INFO [2026-04-23 22:56:09] C:\Users\24850\Desktop\游戏业务主机管理\sysu-xr-business\.venv\Lib\site-packages\django\core\servers\basehttp.py 161 log_message 25384 33444 
+ 	 "GET / HTTP/1.1" 200 7586 
+
+INFO [2026-04-23 22:57:25] C:\Users\24850\Desktop\游戏业务主机管理\sysu-xr-business\.venv\Lib\site-packages\django\core\servers\basehttp.py 161 log_message 25384 33444 
+ 	 "GET /biz-list HTTP/1.1" 200 346 
+
+INFO [2026-04-23 23:01:16] C:\Users\24850\Desktop\游戏业务主机管理\sysu-xr-business\.venv\Lib\site-packages\django\core\servers\basehttp.py 161 log_message 25384 35972 
+ 	 "OPTIONS //biz-list HTTP/1.1" 200 0 
+
+INFO [2026-04-23 23:01:17] C:\Users\24850\Desktop\游戏业务主机管理\sysu-xr-business\.venv\Lib\site-packages\django\core\servers\basehttp.py 161 log_message 25384 33444 
+ 	 "GET //biz-list HTTP/1.1" 200 346 
+
