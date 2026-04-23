@@ -1,0 +1,3 @@
+ERROR [2026-04-23 19:55:00] C:\Users\24850\Desktop\游戏业务主机管理\sysu-xr-business\blueking\component\base.py 97 _call 7172 33672 
+ 	 Component return error message: business id [bk_biz_id] This field is required., request_id=bd10b68e292f48bdaba9aee923168f77, url=https://bkapi.ce.bktencent.com/api/c/compapi/v2/cc/search_module/, params=None, data={'bk_biz_id': '', 'bk_set_id': '', 'fields': ['bk_module_id', 'bk_module_name', 'bk_set_id', 'bk_biz_id', 'bk_created_at', 'bk_supplier_account']}, response={"result": false, "code": 1306000, "data": null, "message": "business id [bk_biz_id] This field is required.", "request_id": "bd10b68e292f48bdaba9aee923168f77"} 
+
